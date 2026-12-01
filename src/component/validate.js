@@ -58,8 +58,7 @@ export function validateOptions<P, X, C, ExtType>(
     throw new Error(`Expected options to be passed`);
   }
 
-  // eslint-disable-next-line security/detect-unsafe-regex
-  if (!options.tag || !options.tag.match(/^([a-z0-9][a-z0-9-]*)+[a-z0-9]+$/)) {
+  if (!options.tag || !options.tag.match(/^[a-z0-9][a-z0-9-]*[a-z0-9]$/)) {
     throw new Error(`Invalid options.tag: ${options.tag}`);
   }
 
